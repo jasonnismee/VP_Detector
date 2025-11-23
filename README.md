@@ -3,7 +3,7 @@ Dự án sử dụng Deep Learning (Mô hình ResNet18) để phân loại ảnh
 
 Dự án không chỉ tập trung vào độ chính xác mà còn áp dụng kỹ thuật **Explainable AI (Grad-CAM)** để đảm bảo mô hình thực sự "nhìn" vào vùng phổi bệnh chứ không học vẹt.
 
-## 📊 Kết quả (Performance)
+## Kết quả 
 
 | Giai đoạn | Phương pháp | Val Accuracy | Nhận xét |
 | :--- | :--- | :--- | :--- |
@@ -12,8 +12,7 @@ Dự án không chỉ tập trung vào độ chính xác mà còn áp dụng k�
 
 > **Kết luận:** Đối với bộ dữ liệu này, việc giữ nguyên kiến thức của ResNet18 (ImageNet) và chỉ huấn luyện lớp phân loại cuối cùng mang lại hiệu quả cao nhất.
 
-## 🛠️ Cài đặt (Installation)
-
+## Cài đặt 
 1. **Clone repository:**
    ```bash
    git clone [https://github.com/jasonnismee/VP_Detector.git](https://github.com/jasonnismee/VP_Detector.git)
